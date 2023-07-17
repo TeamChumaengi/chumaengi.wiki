@@ -15,6 +15,7 @@
 
 따라서, **쿠버네티스 클러스터를 구성하고 관리하는 가장 간단한 방법은** 각 클라우드 서비스에서 제공하는 **관리형 쿠버네티스 도구를 이용하는 것**! 예를 들자면,,
 
+- OCI의 Oracle Container Engine for Kubernetes (OKE)
 - Azure의 Azure Kubernetes (AKS)
 - AWS의 Amazon Elastic Kubernetes Service (EKS)
 - GCP의 Google Kubernetes Engine (GKE)
